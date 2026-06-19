@@ -212,3 +212,19 @@
 .ru {
     color: #7E7E82;
 }
+
+.en {
+    transition: color 0.5s ease;
+}
+
+.en:hover {
+    color: #7E7E82;
+}
+
+.ch {
+    transition: color 0.5s ease;
+}
+
+.ch:hover {
+    color: #7E7E82; 
+}
