@@ -1,0 +1,214 @@
+@font-face {
+    font-family: 'TTLakes';
+    src: url('TTLakes-Regular.woff') format('woff');
+    font-weight: normal;
+}
+
+@font-face {
+    font-family: 'TTLakes';
+    src: url('TTLakes-Bold.woff') format('woff');
+    font-weight: bold;
+}
+
+.sidebar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 320px;
+    height: 1024px;
+    background-color: #ffffff;
+    color: #000000;
+    overflow-y: auto;
+    padding: 20px;
+    box-shadow: 20px 0 20px rgba(72, 69, 69, 0.1);
+}
+
+.burger-icon {
+    cursor: pointer;
+}
+
+.logo {
+    margin-left: 20px;
+    cursor: pointer;
+}
+
+.search-icon {
+    margin-left: 110px;
+    cursor: pointer;
+}
+
+.menu {
+    margin-top: 50px;
+    width: 222px;
+    height: 876px;
+    margin-left: -7px;
+}
+
+.line {
+    width: 4px;
+    height: 42px;
+    background-color: #41F6D7;
+    margin-left: -12px;
+    border-radius: 0px 4px 4px 0px;
+}
+
+.repair {
+    margin-top: -30px;
+    margin-left: 10px;
+    font-family: 'TTLakes', sans-serif;
+    font-weight: normal;
+    font-size: 16px;
+    color: #7E7E82;
+    cursor: pointer;
+}
+
+.services {
+    font-family: 'TTLakes', sans-serif;
+    font-weight: normal;
+    margin-left: 10px;
+    margin-top: 30px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: color 0.5s ease;
+}
+
+.services:hover {
+    color: #7E7E82;
+}
+
+.corporate {
+    font-family: 'TTLakes', sans-serif;
+    font-weight: normal;
+    margin-left: 10px;
+    margin-top: 30px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: color 0.5s ease;
+}
+
+.corporate:hover {
+    color: #7E7E82;
+}
+
+.sellers {
+    font-family: 'TTLakes', sans-serif;
+    font-weight: normal;
+    margin-left: 10px;
+    margin-top: 30px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: color 0.5s ease;
+}
+
+.sellers:hover {
+    color: #7E7E82;
+}
+
+.partners {
+    font-family: 'TTLakes', sans-serif;
+    font-weight: normal;
+    margin-left: 10px;
+    margin-top: 30px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: color 0.5s ease;
+}
+
+.partners:hover {
+    color: #7E7E82;
+}
+
+.brands {
+    font-family: 'TTLakes', sans-serif;
+    font-weight: normal;
+    margin-left: 10px;
+    margin-top: 30px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: color 0.5s ease;
+}
+
+.brands:hover {
+    color: #7E7E82;
+}
+
+.locations {
+    font-family: 'TTLakes', sans-serif;
+    font-weight: normal;
+    margin-left: 10px;
+    margin-top: 30px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: color 0.5s ease;
+}
+
+.locations:hover {
+    color: #7E7E82;
+}
+
+.contacts {
+    font-family: 'TTLakes', sans-serif;
+    font-weight: normal;
+    margin-left: 10px;
+    margin-top: 30px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: color 0.5s ease;
+}
+
+.contacts:hover {
+    color: #7E7E82;
+}
+
+.contact-data {
+    margin-top: 250px;
+}
+
+.contact-data__img {
+    margin-left: 10px;
+}
+
+.phone-icon {
+    margin-left: 10px;
+    cursor: pointer;
+}
+
+.chat-icon {
+    margin-left: 10px;
+    cursor: pointer;
+}
+
+.profile-icon {
+    margin-left: 10px;
+    cursor: pointer;
+}
+
+.email {
+    margin-left: 10px;
+    margin-top: 10px;
+    font-family: 'TTLakes', sans-serif;
+    font-weight: normal;
+}
+
+.phone {
+    margin-left: 10px;
+    margin-top: 10px;
+    font-size: 24px;
+    font-family: 'TTLakes', sans-serif;
+    font-weight: bold;
+}
+
+.language {
+    display: flex;
+    gap: 10px;
+    font-family: 'TTLakes', sans-serif;
+    font-weight: normal;
+    font-size: 16px;
+    margin-left: 10px;
+    margin-top: 20px;
+    cursor: pointer;
+}
+
+.ru {
+    color: #7E7E82;
+}
